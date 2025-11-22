@@ -1,0 +1,8 @@
+{
+  "name": "Quản Lý Vốn AI",
+  "description": "Ứng dụng quản lý vốn cá cược thể thao chuyên nghiệp và phân tích trận đấu bằng AI Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
